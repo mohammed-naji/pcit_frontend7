@@ -1,0 +1,79 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  height: 3000px
+}
+
+img {
+  max-width: 100%;
+}
+
+.container {
+  width: 80%;
+  margin: 0 auto;
+}
+
+/* .wrapper {
+  position: relative;
+  margin-top: 50px;
+}
+
+.wrapper textarea {
+  display: block;
+  width: 100%;
+  resize: none;
+  padding: 10px;
+  outline: none;
+}
+
+.wrapper textarea.error {
+  border: 1px solid red;
+  color: red;
+}
+
+.wrapper p {
+  margin: 0;
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  font-size: 12px;
+  color: #717171;
+}
+
+.timer {
+  font-size: 12px;
+  color: #555;
+  display: none;
+} */
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all .3s ease;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.modal.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.modal .content {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 5px;
+  text-align: center;
+  width: 60%
+}
